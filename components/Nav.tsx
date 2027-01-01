@@ -27,7 +27,7 @@ export default function Nav() {
         <div style={{ maxWidth: 1240, margin: "0 auto", padding: "14px 28px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, position: "relative" }}>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={(e) => { setOpen(false); if (window.location.pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); } }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/logo.svg" alt="One World Professionals" style={{ height: 54, width: "auto" }} />
+            <img src="/img/logo.svg" alt="One World Professionals" style={{ height: 65, width: "auto" }} />
           </Link>
           <div className="owp-desktop-links" style={{ position: "absolute", left: "50%", transform: "translateX(-50%)", display: "flex", gap: 30, alignItems: "center" }}>
             {LINKS.map(([label, href]) => (
@@ -48,7 +48,7 @@ export default function Nav() {
         </div>
       </nav>
       {open && (
-        <div style={{ position: "fixed", top: 89, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#fafafc", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={(e) => { setOpen(false); if (window.location.pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); } }}>
+        <div style={{ position: "fixed", top: 101, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#fafafc", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={(e) => { setOpen(false); if (window.location.pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); } }}>
           {LINKS.map(([label, href]) => (
             <Link key={href} href={href} style={{ color: "#0a2e6e", textDecoration: "none", fontSize: 22, fontWeight: 700, padding: "14px 0", borderBottom: "1px solid rgba(10,46,110,0.09)" }}>{label}</Link>
           ))}
