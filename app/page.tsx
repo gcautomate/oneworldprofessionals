@@ -29,7 +29,7 @@ export default function Home() {
   return (
     <main style={{ paddingTop: 68 }}>
       {/* HERO — editorial split */}
-      <section style={{ maxWidth: 1240, margin: "0 auto", padding: "86px 28px 84px", alignItems: "start", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)" }} className="hero-split">
+      <section style={{ maxWidth: 1240, margin: "0 auto", padding: "86px 28px 84px", alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)" }} className="hero-split">
         <div>
           <h1 className="display" style={{ fontSize: "clamp(1.9rem, min(4.4vw, 5.8vh), 2.55rem)", lineHeight: 1.12, color: INK, margin: "0 0 18px" }}>
             <span style={{ display: "block", paddingTop: 0 }}>Empowering global solutions</span><span style={{ display: "block" }}>+ a connected future</span>
@@ -56,7 +56,7 @@ export default function Home() {
             <Link href="/contact" style={{ border: "1.5px solid #c4cfe2", color: INK, padding: "12.5px 28px", borderRadius: 8, textDecoration: "none", fontWeight: 600, fontSize: 15, background: "white" }}>Start a conversation</Link>
           </div>
         </div>
-        <div style={{ position: "relative", aspectRatio: "4/4.2", maxHeight: 620, borderRadius: 20, overflow: "hidden", boxShadow: "0 20px 60px rgba(10,46,110,0.18)" }} className="hero-arch">
+        <div style={{ position: "relative", height: "min(560px, calc(100vh / 1.1 - 230px))", minHeight: 400, borderRadius: 20, overflow: "hidden", boxShadow: "0 20px 60px rgba(10,46,110,0.18)" }} className="hero-arch">
           <Image src="/img/hero.jpg" alt="One World Professionals — connected future" fill priority style={{ objectFit: "cover" }} />
         </div>
       </section>
