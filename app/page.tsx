@@ -29,12 +29,12 @@ export default function Home() {
   return (
     <main style={{ paddingTop: 68 }}>
       {/* HERO — editorial split */}
-      <section style={{ maxWidth: 1240, margin: "0 auto", padding: "86px 28px 84px", alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)" }} className="hero-split">
+      <section style={{ maxWidth: 1240, margin: "0 auto", padding: "calc(clamp(44px, 7vh, 84px) + 44px) 28px clamp(44px, 7vh, 84px)", alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)" }} className="hero-split">
         <div>
-          <h1 className="display" style={{ fontSize: "clamp(1.9rem, min(4.4vw, 5.8vh), 2.55rem)", lineHeight: 1.12, color: INK, margin: "0 0 18px" }}>
-            <span style={{ display: "block", paddingTop: 0 }}>Empowering global solutions</span><span style={{ display: "block" }}>+ a connected future</span>
+          <h1 className="display" style={{ fontSize: "clamp(2rem, min(4.6vw, 6vh), 3.4rem)", lineHeight: 1.08, color: INK, margin: "0 0 18px" }}>
+            Empowering global solutions + a connected future
           </h1>
-          <p style={{ fontSize: "clamp(1rem, 1.35vw, 1.12rem)", lineHeight: 1.75, color: MUTED, margin: "0 0 26px", maxWidth: 460 }}>
+          <p style={{ fontSize: "clamp(1rem, 1.35vw, 1.12rem)", lineHeight: 1.75, color: MUTED, margin: "0 0 26px", maxWidth: 440 }}>
             A partnership that prioritizes your goals and accelerates your growth — transparent, expert, and tailored to you.
           </p>
           <div style={{ display: "flex", gap: 26, flexWrap: "wrap", marginBottom: 30 }}>
