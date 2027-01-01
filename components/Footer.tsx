@@ -49,7 +49,8 @@ export default function Footer() {
 
       <div style={{ maxWidth: 1150, margin: "26px auto 0", padding: "0 28px", display: "flex", alignItems: "center", gap: 14 }}>
         <div style={{ flex: 1, height: 1, background: "rgba(199,214,242,0.14)" }} />
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(47,125,246,0.7)" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="10" /><path d="M2 12h20" /></svg>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/img/mark-white.svg" alt="" style={{ width: 20, height: 20, opacity: 0.9 }} />
         <div style={{ flex: 1, height: 1, background: "rgba(199,214,242,0.14)" }} />
       </div>
 

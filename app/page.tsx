@@ -56,7 +56,7 @@ export default function Home() {
             <Link href="/contact" style={{ border: "1.5px solid #c4cfe2", color: INK, padding: "12.5px 28px", borderRadius: 8, textDecoration: "none", fontWeight: 600, fontSize: 15, background: "white" }}>Start a conversation</Link>
           </div>
         </div>
-        <div style={{ position: "relative", aspectRatio: "4/4.2", maxHeight: "calc(100vh / 1.1 - 172px)", borderRadius: "200px 200px 18px 18px", overflow: "hidden", boxShadow: "0 20px 60px rgba(10,46,110,0.18)" }} className="hero-arch">
+        <div style={{ position: "relative", aspectRatio: "4/4.2", maxHeight: "calc(100vh / 1.1 - 172px)", borderRadius: 4, overflow: "hidden", clipPath: "polygon(0 0, 100% 0, 100% calc(100% - 56px), calc(100% - 56px) 100%, 0 100%)", boxShadow: "0 20px 60px rgba(10,46,110,0.18)" }} className="hero-arch">
           <Image src="/img/hero.jpg" alt="One World Professionals — connected future" fill priority style={{ objectFit: "cover" }} />
         </div>
       </section>

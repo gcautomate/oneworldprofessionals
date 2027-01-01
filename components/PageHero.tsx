@@ -16,7 +16,7 @@ export default function PageHero({ eyebrow, title, lede, img, imgAlt }: { eyebro
         <h1 className="display" style={{ fontSize: "clamp(2.1rem, 4.4vw, 3.4rem)", lineHeight: 1.08, color: INK, margin: "0 0 18px" }}>{title}</h1>
         {lede && <p style={{ fontSize: "clamp(1rem,1.3vw,1.1rem)", lineHeight: 1.75, color: MUTED, margin: 0, maxWidth: 520 }}>{lede}</p>}
       </div>
-      <div style={{ position: "relative", aspectRatio: "4/3.1", borderRadius: "140px 140px 16px 16px", overflow: "hidden", boxShadow: "0 16px 44px rgba(10,46,110,0.14)" }} className="pagehero-arch">
+      <div style={{ position: "relative", aspectRatio: "4/3.1", borderRadius: 4, overflow: "hidden", clipPath: "polygon(0 0, 100% 0, 100% calc(100% - 44px), calc(100% - 44px) 100%, 0 100%)", boxShadow: "0 16px 44px rgba(10,46,110,0.14)" }} className="pagehero-arch">
         <Image src={img} alt={imgAlt} fill priority style={{ objectFit: "cover" }} />
       </div>
     </section>
