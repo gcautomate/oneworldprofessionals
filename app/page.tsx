@@ -29,7 +29,7 @@ export default function Home() {
   return (
     <main style={{ paddingTop: 68 }}>
       {/* HERO — editorial split */}
-      <section style={{ maxWidth: 1240, margin: "0 auto", padding: "48px 28px", height: "calc(100vh / 1.1 - 76px)", minHeight: 560, alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)" }} className="hero-split">
+      <section style={{ maxWidth: 1240, margin: "0 auto", padding: "48px 28px", height: "calc(100vh / 1.1 - 102px)", minHeight: 560, alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)" }} className="hero-split">
         <div>
           <h1 className="display" style={{ fontSize: "clamp(2rem, min(4.4vw, 5.8vh), 3.5rem)", lineHeight: 1.08, color: INK, margin: "0 0 18px" }}>
             Empowering global solutions + a connected future
