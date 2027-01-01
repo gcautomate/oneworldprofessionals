@@ -1,0 +1,60 @@
+"use client";
+import Link from "next/link";
+import { useState, useEffect } from "react";
+
+const LINKS: [string, string][] = [
+  ["Services", "/services"], ["Future", "/future"], ["FAQs", "/faq"], ["Blog", "/blog"],
+];
+
+export default function Nav() {
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  return (
+    <>
+      <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,250,252,0.92)", backdropFilter: "blur(14px)", borderBottom: scrolled ? "1px solid rgba(10,22,40,0.14)" : "1px solid transparent", transition: "border-color .25s" }}>
+        <div style={{ maxWidth: 1240, margin: "0 auto", padding: "14px 28px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, position: "relative" }}>
+          <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={() => setOpen(false)}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/img/logo.svg" alt="One World Professionals" style={{ height: 40, width: "auto" }} />
+          </Link>
+          <div className="owp-desktop-links" style={{ position: "absolute", left: "50%", transform: "translateX(-50%)", display: "flex", gap: 30, alignItems: "center" }}>
+            {LINKS.map(([label, href]) => (
+              <Link key={href} href={href} style={{ color: "#3d4a5c", textDecoration: "none", fontSize: 14.5, fontWeight: 450, letterSpacing: 0.2 }}>{label}</Link>
+            ))}
+          </div>
+          <Link href="/contact" className="owp-desktop-links" style={{ background: "#0a2e6e", color: "#fff", padding: "9px 22px", borderRadius: 999, textDecoration: "none", fontSize: 13.5, fontWeight: 600, boxShadow: "0 1px 4px rgba(10,46,110,.3)" }}>Contact Us</Link>
+          <button
+            aria-label="Menu"
+            onClick={() => setOpen(!open)}
+            className="owp-burger"
+            style={{ display: "none", background: "none", border: "none", cursor: "pointer", padding: 8 }}
+          >
+            <div style={{ width: 24, height: 2.5, background: "#0a2e6e", margin: "5px 0", borderRadius: 2, transition: "all .25s", transform: open ? "rotate(45deg) translate(5px, 5px)" : "none" }} />
+            <div style={{ width: 24, height: 2.5, background: "#0a2e6e", margin: "5px 0", borderRadius: 2, opacity: open ? 0 : 1, transition: "all .2s" }} />
+            <div style={{ width: 24, height: 2.5, background: "#0a2e6e", margin: "5px 0", borderRadius: 2, transition: "all .25s", transform: open ? "rotate(-45deg) translate(5px, -5px)" : "none" }} />
+          </button>
+        </div>
+      </nav>
+      {open && (
+        <div style={{ position: "fixed", top: 63, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#fafafc", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={() => setOpen(false)}>
+          {LINKS.map(([label, href]) => (
+            <Link key={href} href={href} style={{ color: "#0a2e6e", textDecoration: "none", fontSize: 22, fontWeight: 700, padding: "14px 0", borderBottom: "1px solid rgba(10,46,110,0.09)" }}>{label}</Link>
+          ))}
+          <Link href="/contact" style={{ marginTop: 20, background: "#0a2e6e", color: "#fff", padding: "14px 22px", borderRadius: 999, textDecoration: "none", fontSize: 16, fontWeight: 700, textAlign: "center" }}>Contact Us</Link>
+        </div>
+      )}
+      <style>{`
+        @media (max-width: 860px) {
+          .owp-desktop-links { display: none !important; }
+          .owp-burger { display: block !important; }
+        }
+      `}</style>
+    </>
+  );
+}

@@ -1,0 +1,28 @@
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --bg: #fafafc;
+  --navy: #0a2e6e;
+  --navy-dark: #071d47;
+  --ink: #141c2b;
+  --muted: #55617a;
+  --accent: #2f7df6;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; zoom: 1.1; }
+.display { font-family: var(--font-display), Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+main h1, main h2 { font-family: var(--font-display), Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+@media (max-width: 880px) {
+  .hero-split, .feat-split, .pagehero-split { grid-template-columns: 1fr !important; }
+  .hero-arch, .pagehero-arch { max-width: 480px; width: 100%; }
+  main > section.hero-split {
+    height: auto !important;
+    min-height: 0 !important;
+    padding-top: 110px !important;
+    padding-bottom: 44px !important;
+  }
+  .hero-arch { aspect-ratio: 4/3.2 !important; max-height: none !important; margin: 0 auto; }
+  .feat-img { order: 1 !important; }
+  .feat-split > div:last-child { order: 2 !important; }
+  .pagehero-split { padding-bottom: 8px !important; gap: 20px !important; }
+  .pagehero-arch { aspect-ratio: 4/3 !important; border-radius: 90px 90px 14px 14px !important; margin: 0 auto; }
+}
