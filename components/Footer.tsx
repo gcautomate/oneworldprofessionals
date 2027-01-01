@@ -20,7 +20,7 @@ export default function Footer() {
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/logo.svg" alt="" style={{ height: 30, width: "auto", filter: "brightness(0) invert(1)" }} />
+            <img src="/img/logo.svg" alt="" style={{ height: 34, width: "auto", filter: "brightness(0) invert(1)" }} />
           </div>
           <p>Empowering global solutions and a connected future — end-to-end telecom network services, from design through optimization.</p>
           <p style={{ fontStyle: "italic", fontSize: 13.5, opacity: 0.8 }}>&ldquo;Success is a shared journey.&rdquo;</p>
