@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export const metadata = { title: "Building a Connected World", description: "How One World Professionals is shaping the future of telecommunications — 5G, IoT, AI, and end-to-end network solutions for what comes next." };
+export const metadata = { title: "Building a Connected World", description: "How One World Professionals is shaping the future of telecommunications — 5G, IoT, AI, and end-to-end network solutions for what comes next.", alternates: { canonical: "/future" } };
 
 const INK = "#141c2b";
 const MUTED = "#55617a";

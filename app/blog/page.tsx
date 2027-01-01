@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const metadata = { title: "Blog", description: "Insights from One World Professionals on telecommunications, 5G, and the connected future." };
+export const metadata = { title: "Blog", description: "Insights from One World Professionals on telecommunications, 5G, and the connected future.", alternates: { canonical: "/blog" } };
 
 const INK = "#141c2b";
 const MUTED = "#55617a";

@@ -1,4 +1,4 @@
-export const metadata = { title: "Contact Us", description: "Contact One World Professionals — +1 (425) 591-6842, rajanbabu@oneworldprofessionals.org, Sammamish WA. Schedule a consultation." };
+export const metadata = { title: "Contact Us", description: "Contact One World Professionals — +1 (425) 591-6842, rajanbabu@oneworldprofessionals.org, Sammamish WA. Schedule a consultation.", alternates: { canonical: "/contact" } };
 
 const NAVY = "#0a2e6e";
 const INK = "#141c2b";

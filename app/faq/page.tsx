@@ -1,4 +1,4 @@
-export const metadata = { title: "FAQs", description: "Answers about One World Professionals — services, industries, quality standards, 5G approach, technology trials, and how to get started." };
+export const metadata = { title: "FAQs — Telecom Services Questions Answered", description: "Answers about One World Professionals — services, industries, quality standards, 5G approach, technology trials, and how to get started.", alternates: { canonical: "/faq" } };
 
 const INK = "#141c2b";
 const MUTED = "#55617a";
@@ -15,9 +15,17 @@ const FAQS: [string, string][] = [
   ["How can I get started with your services?", "Reach out through our Contact page to schedule a consultation — our team will work with you to understand your needs and outline the best solutions."],
 ];
 
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+};
+
 export default function Faq() {
   return (
     <main style={{ maxWidth: 860, margin: "0 auto", padding: "140px 24px 90px" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <p style={{ color: NAVY, fontSize: 13.5, fontWeight: 600, letterSpacing: 0.4, marginBottom: 12 }}>— Frequently asked questions</p>
       <h1 className="display" style={{ fontSize: "clamp(2rem,4.4vw,3.1rem)", color: INK, margin: "0 0 14px" }}>Straight answers</h1>
       <p style={{ fontSize: 16.5, lineHeight: 1.75, color: MUTED, margin: "0 0 40px" }}>The questions our customers ask most — answered plainly.</p>
