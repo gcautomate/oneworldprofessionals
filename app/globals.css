@@ -20,7 +20,7 @@ main h1, main h2 { font-family: var(--font-display), Georgia, serif; font-weight
     padding-top: 26px !important;
     padding-bottom: 44px !important;
   }
-  .hero-arch { aspect-ratio: 4/3.2 !important; max-height: none !important; margin: 0 auto; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 36px), calc(100% - 36px) 100%, 0 100%) !important; }
+  .hero-arch { aspect-ratio: 4/3.2 !important; max-height: none !important; margin: 0 auto; }
   .feat-img { order: 1 !important; }
   .feat-split > div:last-child { order: 2 !important; }
   .pagehero-split { padding-bottom: 8px !important; gap: 20px !important; }

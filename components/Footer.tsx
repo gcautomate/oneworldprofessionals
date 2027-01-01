@@ -20,7 +20,7 @@ export default function Footer() {
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/logo.svg" alt="" style={{ height: 34, width: "auto", filter: "brightness(0) invert(1)" }} />
+            <img src="/img/logo-white.svg" alt="One World Professionals" style={{ height: 46, width: "auto" }} />
           </div>
           <p>Empowering global solutions and a connected future — end-to-end telecom network services, from design through optimization.</p>
           <p style={{ fontStyle: "italic", fontSize: 13.5, opacity: 0.8 }}>&ldquo;Success is a shared journey.&rdquo;</p>
@@ -50,7 +50,7 @@ export default function Footer() {
       <div style={{ maxWidth: 1150, margin: "26px auto 0", padding: "0 28px", display: "flex", alignItems: "center", gap: 14 }}>
         <div style={{ flex: 1, height: 1, background: "rgba(199,214,242,0.14)" }} />
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/img/mark-white.svg" alt="" style={{ width: 20, height: 20, opacity: 0.9 }} />
+        <img src="/img/mark-white.svg" alt="" style={{ width: 26, height: 26, opacity: 0.95 }} />
         <div style={{ flex: 1, height: 1, background: "rgba(199,214,242,0.14)" }} />
       </div>
 
