@@ -17,7 +17,7 @@ export default function Nav() {
   }, []);
   return (
     <>
-      <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,250,252,0.92)", backdropFilter: "blur(14px)", borderBottom: scrolled ? "1px solid rgba(10,22,40,0.14)" : "1px solid transparent", transition: "border-color .25s" }}>
+      <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,250,252,0.92)", backdropFilter: "blur(14px)", borderBottom: "1px solid rgba(10,22,40,0.14)" }}>
         <div style={{ background: "#071d47", padding: "5px 28px", textAlign: "center" }}>
           <span style={{ color: "rgba(255,255,255,0.85)", fontSize: 12, letterSpacing: 0.3 }}>
             This is a preview of your managed website —{" "}
